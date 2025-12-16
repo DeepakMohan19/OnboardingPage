@@ -1,0 +1,159 @@
+/* FORM CONTAINER */
+.form {
+  margin-top: 7.5%;
+}
+
+/* FORM TITLE */
+.title {
+  text-align: center;   
+  color: #000;
+  margin-top: 2%;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* ROW STYLES */
+.row {
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* FIELD STYLES */
+.field {
+  flex: 1;
+}
+
+.field.large {
+  flex: 2;  
+}
+
+/* LABEL STYLES */
+label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #000;
+  font-size: 16.3px;
+}
+
+/* INPUT & SELECT STYLES */
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* FINISH BUTTON */
+.finish-btn {
+  width: 100%;
+  padding: 9px;
+  background: #0b3d1c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 2%;
+}
+
+.finish-btn:hover {
+  background: #0e4f25;
+}
+
+/* MEDIA QUERIES: MOBILE (max-width: 480px) */
+@media (max-width: 480px) {
+  /* CARD STYLES */
+  .card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  /* ROW ADJUSTMENTS */
+  .row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* FIELD ADJUSTMENTS */
+  .field,
+  .field.large {
+    flex: 1;
+  }
+
+  /* TITLE ADJUSTMENTS */
+  .title {
+    font-size: 20px;
+  }
+
+  /* LABEL ADJUSTMENTS */
+  label {
+    font-size: 14px;
+  }
+
+  /* INPUT & SELECT ADJUSTMENTS */
+  input,
+  select {
+    font-size: 13px;
+    padding: 9px;
+  }
+
+  /* FINISH BUTTON ADJUSTMENTS */
+  .finish-btn {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  /* FORM ADJUSTMENT */
+  .form {
+    margin-top: 15%;
+  }
+}
+
+/* MEDIA QUERIES: TABLETS (601px - 768px) */
+@media (min-width: 601px) and (max-width: 768px) {
+  .card {
+    width: 70%;
+  }
+
+  .row {
+    gap: 12px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  input,
+  select {
+    font-size: 14px;
+  }
+}
+
+/* MEDIA QUERIES: LARGE TABLETS (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .card {
+    width: 60%;
+  }
+
+  .row {
+    gap: 15px;
+  }
+
+  .title {
+    font-size: 23px;
+  }
+}
+
+/* MEDIA QUERIES: DESKTOPS (1025px - 1440px) */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .card {
+    width: 420px;
+  }
+
+  .form {
+    margin-top: 7%;
+  }
+}

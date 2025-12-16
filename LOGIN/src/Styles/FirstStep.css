@@ -1,0 +1,133 @@
+/* VARIABLES (can be added if needed later) */
+
+/* DEFAULT STYLES (DESKTOP-FIRST) */
+.User-Name,
+.User-id {
+    width: 88%;
+    margin-bottom: 12px;
+    margin-left: 5%;
+    margin-top: 1rem;
+}
+
+/* INPUT STYLES */
+.Input-User {
+    width: 100%;
+    height: 30px;
+    border: 1px solid cyan;
+    padding: 0 0.5rem;
+    box-sizing: border-box;
+}
+
+/* FLEX BUTTON STYLES */
+.flex-size,
+.flex-size-change {
+    display: inline-block;
+    width: fit-content;
+    padding: 0.4rem 0.8rem;
+    height: auto;
+    border-radius: 6px;
+    margin-left: 10px;
+    margin-top: 8px;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* FLEX BUTTON COLORS */
+.flex-size {
+    background-color: rgb(233, 233, 233);
+    color: black;
+}
+
+.flex-size-change {
+    background-color: black;
+    color: white;
+}
+
+/* NEXT BUTTON STYLES */
+.next-btn {
+    width: 90%;
+    margin-left: 5%;
+    padding: 9px;
+    background: #000000;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 3%;
+}
+
+/* MEDIA QUERIES: SMALL DEVICES (PHONES <600px) */
+@media (max-width: 600px) {
+    /* USER FIELDS */
+    .User-Name,
+    .User-id {
+        width: 90%;
+        margin-left: 5%;
+        font-size: 14px;
+    }
+
+    /* INPUT FIELD */
+    .Input-User {
+        height: 28px;
+        font-size: 14px;
+    }
+
+    /* FLEX BUTTONS */
+    .flex-size,
+    .flex-size-change {
+        padding: 0.3rem 0.6rem;
+        margin-left: 5px;
+        font-size: 13px;
+    }
+}
+
+/* MEDIA QUERIES: MEDIUM DEVICES (TABLETS 601px - 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+    /* USER FIELDS */
+    .User-Name,
+    .User-id {
+        width: 85%;
+        margin-left: 7%;
+        font-size: 15px;
+    }
+
+    /* INPUT FIELD */
+    .Input-User {
+        height: 30px;
+        font-size: 15px;
+    }
+
+    /* FLEX BUTTONS */
+    .flex-size,
+    .flex-size-change {
+        padding: 0.35rem 0.7rem;
+        margin-left: 8px;
+        font-size: 14px;
+    }
+}
+
+/* MEDIA QUERIES: LARGE DEVICES (DESKTOPS >900px) */
+@media (min-width: 901px) {
+    /* USER FIELDS */
+    .User-Name,
+    .User-id {
+        width: 88%;
+        margin-left: 5%;
+        font-size: 16px;
+    }
+
+    /* INPUT FIELD */
+    .Input-User {
+        height: 30px;
+        font-size: 16px;
+    }
+
+    /* FLEX BUTTONS */
+    .flex-size,
+    .flex-size-change {
+        padding: 0.4rem 0.8rem;
+        margin-left: 10px;
+        font-size: 15px;
+    }
+}

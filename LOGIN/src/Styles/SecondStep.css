@@ -1,0 +1,38 @@
+/* FLEX SERVICE BUTTONS */
+.flexServices-size,
+.flexServices-size-change {
+    display: inline-block;
+    width: fit-content;
+    padding: 0.6rem 1.3rem;
+    height: auto;
+    border-radius: 6px;
+    margin-left: 10px;
+    margin-top: 13px;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* NEXT BUTTON 2 STYLES */
+.next-btn2 {
+    width: 90%;
+    margin-left: 5%;
+    padding: 9px;
+    background: #000000;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 3%;
+}
+
+/* FLEX SERVICE BUTTON COLORS */
+.flexServices-size {
+    background-color: rgb(233, 233, 233);
+    color: black;
+}
+
+.flexServices-size-change {
+    background-color: black;
+    color: white;
+}
